@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>EM2 Manutenção Elétrica</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Ads Tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17858911587"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-17858911587');
+</script>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+body{background:#f2f2f2;color:#111;}
+.topo{background:#000;padding:15px;}
+.topo .container{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;}
+.logo{height:60px;}
+.btn-whats,.btn{background:#25d366;color:white;padding:12px 25px;border-radius:30px;border:none;font-weight:bold;cursor:pointer;}
+.hero{background:linear-gradient(to right,#000,#222);color:white;text-align:center;padding:80px 20px;}
+.hero h1{font-size:42px;}
+.hero p{margin-top:15px;font-size:18px;}
+.servicos{padding:60px 20px;background:white;text-align:center;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1000px;margin:auto;}
+.card{background:#111;color:white;padding:30px;border-radius:15px;font-weight:bold;}
+.sobre{padding:60px 20px;background:#eee;text-align:center;}
+footer{background:#000;color:white;text-align:center;padding:20px;}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;background:#25d366;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;border:none;cursor:pointer;}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);justify-content:center;align-items:center;z-index:9999;}
+.modal-content{background:white;padding:30px;border-radius:20px;text-align:center;width:90%;max-width:350px;}
+.modal-content h2{margin-bottom:20px;}
+.modal-content button{width:100%;margin:10px 0;padding:15px;border:none;border-radius:30px;font-size:18px;font-weight:bold;cursor:pointer;}
+.btn-sl{background:#25d366;color:white;}
+.btn-ln{background:#0a66c2;color:white;}
+.btn-fechar{background:#ccc;}
+</style>
+</head>
+
+<body>
+
+<header class="topo">
+  <div class="container">
+    <img src="logo.png" class="logo">
+    <button class="btn-whats" onclick="abrirModal()">WhatsApp</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>EM2 Manutenção Elétrica</h1>
+  <p>Atendimento rápido, profissional e seguro</p>
+  <button class="btn" onclick="abrirModal()">Solicitar Orçamento</button>
+</section>
+
+<section class="servicos">
+  <h2>Serviços</h2>
+  <div class="grid">
+    <div class="card">Instalação de tomadas</div>
+    <div class="card">Troca de disjuntores</div>
+    <div class="card">Quadro de luz</div>
+    <div class="card">Iluminação LED</div>
+    <div class="card">Curto-circuito</div>
+    <div class="card">Manutenção elétrica</div>
+  </div>
+</section>
+
+<section class="sobre">
+  <h2>Sobre a EM2</h2>
+  <p>Atendemos São Leopoldo, Vale do Sinos e Litoral Norte com rapidez e segurança.</p>
+</section>
+
+<footer>
+  <p>© 2026 – EM2 Manutenção Elétrica</p>
+  <p>São Leopoldo: (51) 99457-8420</p>
+  <p>Litoral Norte: (51) 94954-4025</p>
+</footer>
+
+<button class="whatsapp-float" onclick="abrirModal()">💬</button>
+
+<div class="modal" id="modalWhats">
+  <div class="modal-content">
+    <h2>Escolha sua região</h2>
+    <button class="btn-sl" onclick="window.location.href='https://wa.me/5551994578420'">São Leopoldo e Região</button>
+    <button class="btn-ln" onclick="window.location.href='https://wa.me/555194954025'">Litoral Norte</button>
+    <button class="btn-fechar" onclick="fecharModal()">Cancelar</button>
+  </div>
+</div>
+
+<script>
+function abrirModal(){document.getElementById("modalWhats").style.display="flex";}
+function fecharModal(){document.getElementById("modalWhats").style.display="none";}
+if("serviceWorker" in navigator){navigator.serviceWorker.register("service-worker.js");}
+</script>
+
+</body>
+</html>
